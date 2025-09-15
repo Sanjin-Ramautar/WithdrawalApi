@@ -1,0 +1,17 @@
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.AssemblyInfo.cs
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\bin\Debug\net9.0\Bank.Infrastructure.deps.json
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\bin\Debug\net9.0\Bank.Infrastructure.dll
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\bin\Debug\net9.0\Bank.Infrastructure.pdb
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\bin\Debug\net9.0\Bank.Application.dll
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\bin\Debug\net9.0\Bank.Domain.dll
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\bin\Debug\net9.0\Bank.Domain.pdb
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\bin\Debug\net9.0\Bank.Application.pdb
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\obj\Debug\net9.0\Bank.Inf.EBD0854A.Up2Date
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.dll
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\obj\Debug\net9.0\refint\Bank.Infrastructure.dll
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.pdb
+C:\Users\Sanjin\Documents\BankWithdrawalApi\BankWithdrawalApi\src\Bank.Infrastructure\obj\Debug\net9.0\ref\Bank.Infrastructure.dll

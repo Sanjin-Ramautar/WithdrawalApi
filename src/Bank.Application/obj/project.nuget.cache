@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "K6R1aNMkAkE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Sanjin\\Documents\\BankWithdrawalApi\\BankWithdrawalApi\\src\\Bank.Application\\Bank.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sanjin\\.nuget\\packages\\polly\\8.5.0\\polly.8.5.0.nupkg.sha512",
+    "C:\\Users\\Sanjin\\.nuget\\packages\\polly.core\\8.5.0\\polly.core.8.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

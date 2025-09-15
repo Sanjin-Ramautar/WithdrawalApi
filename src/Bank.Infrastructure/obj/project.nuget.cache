@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "H9Iuq+XK36M=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Sanjin\\Documents\\BankWithdrawalApi\\BankWithdrawalApi\\src\\Bank.Infrastructure\\Bank.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sanjin\\.nuget\\packages\\awssdk.core\\4.0.0.26\\awssdk.core.4.0.0.26.nupkg.sha512",
+    "C:\\Users\\Sanjin\\.nuget\\packages\\awssdk.simplenotificationservice\\4.0.1.1\\awssdk.simplenotificationservice.4.0.1.1.nupkg.sha512",
+    "C:\\Users\\Sanjin\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Sanjin\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Sanjin\\.nuget\\packages\\polly\\8.5.0\\polly.8.5.0.nupkg.sha512",
+    "C:\\Users\\Sanjin\\.nuget\\packages\\polly.core\\8.5.0\\polly.core.8.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
